@@ -8,8 +8,8 @@
 
 ## 💫 About Me
 
-Hi, I'm **Abdulloh**, a front-end developer from Uzbekistan 🇺🇿.
-I build responsive websites with HTML, CSS and JavaScript, with a focus on clean layouts, smooth animations and attention to detail.
+Hi, I'm **Abdulloh**, a front-end and Cyber-security developer from Uzbekistan 🇺🇿.
+Loading............
 
 - 🔭 I'm currently working on my front-end portfolio
 - 🌱 I'm currently learning modern JavaScript frameworks
